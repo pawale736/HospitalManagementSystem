@@ -54,6 +54,7 @@ public class AppointmentController {
 			status.setStatus(true);
 			status.setMessageIfAny("Appointment successful!");
 			status.setId(id);
+			System.out.println("Testing purpose");
 			return status;
 		} catch (AppointmentServiceException e) {
 			Status status = new Status();

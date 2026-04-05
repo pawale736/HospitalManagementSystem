@@ -24,6 +24,7 @@ public class SecurityConfig {
 		/* you are disabling csrf so no need to csrf token for put,post,delete */
 		
 		
+		
 	}
 
 }
